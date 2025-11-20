@@ -22,8 +22,8 @@ An intelligent AI agent that allows you to query and analyze MySQL databases usi
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/mysql-agent.git
-cd mysql-agent
+git clone https://github.com/omveer999/mysql-ai-agent.git
+cd mysql-ai-agent
 ```
 
 2. Install dependencies:
@@ -173,7 +173,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- Open an issue on [GitHub Issues](https://github.com/YOUR_USERNAME/mysql-agent/issues)
+- Open an issue on [GitHub Issues](https://github.com/omveer999/mysql-ai-agent/issues)
 - Check existing issues and discussions
 
 ## Acknowledgments
